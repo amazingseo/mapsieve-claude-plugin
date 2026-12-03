@@ -11,8 +11,7 @@ Work only with leads saved in the user's MapSieve account. Use `lead_list` or `s
 
 - Reply in the language the user writes in: answers, tables, reports and questions.
 - Keep business names, addresses, Maps links and quoted reviews exactly as they appear.
-- For Google Maps searches, keep the user's own words for the business type and place (for example "dentista en Madrid" or "Zahnarzt Berlin"). Do not translate them to English: Maps finds local listings best in the local language.
-- Write outreach or review replies in the language the user asks for; otherwise use the language of the business's own website or reviews, and say which you chose.
+- Write outreach in the language the user asks for; otherwise use the language of the business's own website or reviews, and say which you chose.
 
 ## Research
 
@@ -20,7 +19,7 @@ Work only with leads saved in the user's MapSieve account. Use `lead_list` or `s
 2. `verify_selected_leads` checks each business's official website for its phone, email and owner name. `research_existing_candidates` enriches leads from their public websites. Each returns a job: follow it with `research_job_status` and `research_job_results`.
 3. `lead_evidence` shows what MapSieve knows about one lead and where each fact came from.
 4. Never merge two branches that share a name. A contact belongs to a lead only when the branch matches exactly.
-5. For a stronger pitch, run `profile_audit_start` on the lead (no owner access needed), and optionally `rank_map_start` and `ai_visibility_start` (see the google-business-profile skill). Use their findings, such as the review gap against the top 3 competitors, missing posts or hours, or not being named by ChatGPT or Google AI, as the concrete problem in the email. Quote the numbers exactly as returned.
+5. For a stronger pitch, use the gaps `lead_evidence` already records (no website, few reviews, missing hours) as the concrete problem in the email. Quote the numbers exactly as stored.
 
 ## Draft outreach
 
@@ -31,3 +30,7 @@ Work only with leads saved in the user's MapSieve account. Use `lead_list` or `s
 5. Only email addresses the business published on its own website or listing. Skip leads without one and say so.
 6. Every email must include the sender's business name and postal address and a plain opt-out line, for example "Reply 'no thanks' and I won't contact you again." If someone opts out, do not contact them again.
 7. A candidate email is not verified deliverable, and a name on a website is not confirmed ownership. Say so when it matters.
+
+## Removal requests
+
+If the user says a business asked not to be contacted, remove it from their shortlists with `shortlist_remove_leads` and do not draft for it again. The business can ask MapSieve to delete its details by emailing info@ai2flows.com.

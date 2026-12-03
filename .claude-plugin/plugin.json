@@ -19,7 +19,7 @@
     "crm",
     "gohighlevel"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://mapsieve.ai2flows.com/lead-finder",
   "supportUrl": "https://mapsieve.ai2flows.com/support",
   "privacyPolicyUrl": "https://mapsieve.ai2flows.com/privacy",

@@ -1,0 +1,27 @@
+{
+  "name": "mapsieve",
+  "displayName": "MapSieve",
+  "version": "1.2.0",
+  "description": "Find local business prospects on Google Maps, audit any Google Business Profile against competitors, check rank heat maps and AI visibility (ChatGPT, Google AI, Perplexity), draft outreach for your approval, and send chosen leads to your CRM. Requires a MapSieve account and the MapSieve Chrome extension.",
+  "author": {
+    "name": "AI2Flows",
+    "email": "info@ai2flows.com",
+    "url": "https://ai2flows.com"
+  },
+  "homepage": "https://mapsieve.ai2flows.com",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "lead generation",
+    "local prospects",
+    "google maps",
+    "local seo",
+    "google business profile",
+    "crm",
+    "gohighlevel"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mapsieve.ai2flows.com/lead-finder",
+  "supportUrl": "https://mapsieve.ai2flows.com/support",
+  "privacyPolicyUrl": "https://mapsieve.ai2flows.com/privacy",
+  "termsOfServiceUrl": "https://mapsieve.ai2flows.com/terms"
+}

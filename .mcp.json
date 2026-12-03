@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mapsieve": {
+      "type": "http",
+      "url": "https://mapsieve.ai2flows.com/mcp"
+    }
+  }
+}
